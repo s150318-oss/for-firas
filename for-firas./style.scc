@@ -1,0 +1,330 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Tajawal', sans-serif;
+  background: #000;
+  color: #fff;
+  min-height: 100vh;
+  overflow-x: hidden;
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: url('assets/background.jpg') center/cover no-repeat;
+  opacity: 0.55;
+  z-index: -1;
+}
+
+.screen {
+  display: none;
+  min-height: 100vh;
+  padding: 40px 20px;
+  text-align: center;
+  animation: fadeIn 0.8s ease;
+}
+.screen.active { display: block; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+h1, h2 { margin-bottom: 20px; font-weight: 700; }
+h1 { font-size: 2.2rem; }
+h2 { font-size: 1.8rem; color: #c792ea; }
+
+.glow {
+  color: #e0b3ff;
+  text-shadow: 0 0 15px #b96cff, 0 0 30px #7b2fff;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: #d8b4f0;
+  margin-bottom: 30px;
+}
+
+.card {
+  background: rgba(40, 10, 60, 0.72);
+  border: 1px solid rgba(185, 108, 255, 0.4);
+  border-radius: 20px;
+  padding: 28px 24px;
+  max-width: 640px;
+  margin: 0 auto 30px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 30px rgba(150, 60, 255, 0.35);
+  line-height: 2;
+  font-size: 1.05rem;
+  text-align: right;
+}
+
+.card.dua {
+  border-color: rgba(255, 200, 120, 0.5);
+  box-shadow: 0 0 30px rgba(255, 180, 100, 0.25);
+}
+
+.highlight {
+  color: #f0c6ff;
+  font-weight: 700;
+  text-shadow: 0 0 10px rgba(200, 120, 255, 0.8);
+}
+
+.btn {
+  background: linear-gradient(135deg, #7b2fff, #b96cff);
+  color: #fff;
+  border: none;
+  padding: 14px 34px;
+  border-radius: 50px;
+  font-family: 'Tajawal', sans-serif;
+  font-size: 1.1rem;
+  cursor: pointer;
+  margin-top: 15px;
+  box-shadow: 0 0 20px rgba(185, 108, 255, 0.6);
+  transition: 0.3s;
+}
+.btn:hover { transform: scale(1.08); box-shadow: 0 0 30px rgba(185, 108, 255, 0.9); }
+
+/* أسباب الحب */
+.reasons-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 18px;
+  max-width: 900px;
+  margin: 0 auto 30px;
+}
+
+.reason-card {
+  background: rgba(30, 5, 50, 0.78);
+  border: 1px solid rgba(185, 108, 255, 0.35);
+  border-radius: 16px;
+  padding: 20px;
+  backdrop-filter: blur(6px);
+  transition: 0.3s;
+  text-align: right;
+}
+.reason-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 25px rgba(185, 108, 255, 0.6);
+}
+.reason-card h3 { color: #d8b4f0; font-size: 1.1rem; margin-bottom: 8px; }
+.reason-card p { font-size: 0.95rem; color: #e8d5ff; line-height: 1.8; }
+
+/* معرض الصور */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 15px;
+  max-width: 850px;
+  margin: 0 auto 40px;
+}
+
+.gallery img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 18px;
+  border: 2px solid rgba(185, 108, 255, 0.4);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+
+.gallery img:hover {
+  transform: scale(1.08) translateY(-5px);
+  border-color: #d8b4f0;
+  box-shadow: 0 0 25px rgba(185, 108, 255, 0.8);
+  z-index: 2;
+}
+
+/* تصميم مشغل الأغاني (الآيبود) */
+.ipod-player {
+  background: linear-gradient(145deg, #1a0b2e, #2d1450);
+  border: 2px solid rgba(185, 108, 255, 0.5);
+  border-radius: 30px;
+  padding: 20px;
+  max-width: 350px;
+  margin: 0 auto 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8), inset 0 0 20px rgba(185, 108, 255, 0.2);
+}
+
+.ipod-screen {
+  background: #0a0514;
+  border-radius: 15px;
+  padding: 15px;
+  border: 1px solid rgba(185, 108, 255, 0.3);
+  box-shadow: inset 0 0 15px rgba(0, 0, 0, 0.8);
+  margin-bottom: 15px;
+}
+
+.ipod-header {
+  color: #b96cff;
+  font-size: 0.9rem;
+  text-align: center;
+  border-bottom: 1px solid rgba(185, 108, 255, 0.3);
+  padding-bottom: 8px;
+  margin-bottom: 10px;
+  text-shadow: 0 0 10px rgba(185, 108, 255, 0.5);
+}
+
+.playlist {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 15px 0;
+  max-height: 150px;
+  overflow-y: auto;
+  text-align: right;
+}
+.playlist::-webkit-scrollbar { width: 5px; }
+.playlist::-webkit-scrollbar-thumb { background: #b96cff; border-radius: 5px; }
+
+.playlist li {
+  padding: 8px 10px;
+  color: #d8b4f0;
+  font-size: 0.9rem;
+  cursor: pointer;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.2s;
+}
+
+.playlist li:hover, .playlist li.active {
+  background: rgba(185, 108, 255, 0.2);
+  color: #fff;
+}
+
+.playlist li::after {
+  content: '▶';
+  font-size: 0.7rem;
+  opacity: 0;
+  color: #b96cff;
+  transition: 0.3s;
+}
+.playlist li:hover::after, .playlist li.active::after { opacity: 1; }
+
+.now-playing {
+  text-align: center;
+  border-top: 1px solid rgba(185, 108, 255, 0.2);
+  padding-top: 10px;
+}
+
+#currentSongTitle {
+  color: #e0b3ff;
+  font-size: 0.85rem;
+  margin-bottom: 8px;
+  min-height: 20px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #7b2fff, #d8b4f0);
+  transition: width 0.1s linear;
+}
+
+.ipod-controls {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+}
+
+.ipod-btn {
+  background: none;
+  border: none;
+  color: #b96cff;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: 0.2s;
+  text-shadow: 0 0 10px rgba(185, 108, 255, 0.5);
+}
+
+.ipod-btn:hover { color: #fff; transform: scale(1.1); }
+
+.play-btn {
+  font-size: 2.2rem;
+  background: rgba(185, 108, 255, 0.1);
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #b96cff;
+}
+
+/* السؤال النهائي والأزرار */
+.question-text {
+  font-size: 1.4rem;
+  color: #e0b3ff;
+  margin: 30px 0;
+  text-shadow: 0 0 15px #b96cff;
+  line-height: 1.8;
+  padding: 0 10px;
+}
+
+.btns { 
+  display: flex; 
+  gap: 20px; 
+  justify-content: center; 
+  align-items: center;
+  margin-top: 50px; 
+  flex-wrap: wrap; 
+  min-height: 120px;
+  position: relative;
+}
+
+.btn.yes { 
+  background: linear-gradient(135deg, #a64dff, #ff66cc); 
+  font-size: 1.2rem;
+  padding: 15px 45px;
+  transition: all 0.4s ease-in-out;
+  z-index: 10;
+}
+
+.btn.no { 
+  background: #333; 
+  color: #aaa; 
+  position: relative;
+  transition: all 0.4s ease-in-out;
+  z-index: 5;
+}
+
+/* مطر القلوب */
+.hearts-rain {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.heart {
+  position: absolute;
+  top: -50px;
+  font-size: 24px;
+  color: #c792ea;
+  animation: fall linear forwards;
+}
+@keyframes fall {
+  to { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+}
+
+@media (max-width: 480px) {
+  h1 { font-size: 1.8rem; }
+  h2 { font-size: 1.5rem; }
+  .card { padding: 22px 18px; font-size: 1rem; }
+}

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>لفروس قلبي وحبيبي 🙁❣️</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;500;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- شاشة البداية -->
+  <div id="intro" class="screen active">
+    <h1 class="glow">🙁❣️لفروس قلبي وحبيبي </h1>
+    <p class="subtitle">رسالة من قلي الي ما يعرف غيرك</p>
+    <button class="btn" onclick="startJourney()">click here</button>
+  </div>
+
+  <!-- رسالة الاعتذار -->
+  <div id="apology" class="screen">
+    <h2>اعتذاري لك من كل قلبي</h2>
+    <div class="card">
+      <p>
+        فراس حبيبي…<br><br>
+        أنا آسفة على كل شي، والله ما تعرف وش كثر ندمانة، حتى وأنا ما أعرف السبب، ولا أعرف ليش أنت زعلان مني. بس أسأل الله أن يبعد هالزعل والضيقة من قلبك.<br><br>
+        مهما صار بينّا ومهما كانت المشكلة كبيرة، أنا بعدني ببقى بحبك. ولو إني سويت كل شي عشان أحاول أرجّعك، بس ما فيه شي يضبط ولا شي يتعدل.<br><br>
+        بس ببقى أحبك، وبكون بمكاني هذا، وبنتظرك لين يطيب قلبك ويروح الغضب من قلبك. ولو أنتظر أسبوع، أسبوعين، ثلاثة، شهر، سنة بنتظرررررر بنتظر. لأن أنا ما انخلقت لغيرك، وأنا ما أريد غيرك وانذر لله اني ما بعيش وولا بشوف وولا بحب وولا بسوي اي شي مع غيرك والله، انا ببقى أحبك دامني عايشه للحين ببقى أحبك لآخر نفس لي. وعدتك وانا على وعدي ليوم الدين اني ما بوقف أحبك لو ايش يصير. <br><br>
+
+      </p>
+    </div>
+    <button class="btn" onclick="showScreen('sorry')"next ➜</button>
+  </div>
+
+  <!-- اعتذار ثانٍ + فتح صفحة جديدة -->
+  <div id="sorry" class="screen">
+    <h2>وأعتذر مرة ثانيه منك</h2>
+    <div class="card">
+      <p>
+        أعتذر على كل شي، ولو إني ما أعرف السبب، وتمنيت أعرفه… بس ما عرفته.<br>
+        أعتذر على كل شي صار.<br><br>
+        وأنا مستعدة أبني معاك حياة جديدة، وعلاقة جديدة، ولو نبدأ من الصفر أنا راضية، لو حياتي بتكون معاك.<br><br>
+        يااااا حظي… ويا حظي 
+      </p>
+    </div>
+    <button class="btn" onclick="showScreen('gratitude')">next ➜</button>
+  </div>
+
+  <!-- ممتنه والله -->
+  <div id="gratitude" class="screen">
+    <h2> ممتنه والله فراس لكل شي 🙁</h2>
+    <div class="card">
+      <p>
+        ممتنه لكل شي سويته لي،<br>
+        لكل شي عشته معاك،<br>
+        لكل السعادة اللي أسعدتني إياها،<br>
+        لكل شي تسويه بس عشان تسعدني وتخلي يومي أحسن،<br>
+        لكل حنية جت منك،<br>
+        لكل بوسة تبوسني فيها على راسي لين ما تجيني الدمعة والصيحة…<br><br>
+        لأن كل هالحنان والحب ما شفته من أقرب ناسي، اللي هم أهلي ومن دمي، ولا شفت منهم هالشي.
+      </p>
+    </div>
+    <button class="btn" onclick="showScreen('promise')">next ➜</button>
+  </div>
+
+  <!-- الوعد -->
+  <div id="promise" class="screen">
+    <h2> وعد مني فروس وعددد</h2>
+    <div class="card">
+      <p>
+        أنا بظل هنا بنفس مكاني،<br>
+        ولو بجلس متضايقة طول عمري راضية.<br>
+        بس أهم شي ما أكون لغيرك، ولا أعيش مع غيرك، ولا أسوي أي شي مع غيرك.<br><br>
+        <span class="highlight">أنت أهم شي عندي بهالدنيا يا فراس.</span><br>
+        أهم من كل شي بحياتي، أهم من دراستي، أهم من حياتي، أهم من أهلي، أهم من صحتي.<br><br>
+        أنت تستاهل إني أحارب عشانك، لأنك نعمتي، أنت النعمة اللي أنتظرها طول عمري، أنت استجابة لدعواتي اللي أدعيها لربي.
+      </p>
+    </div>
+    <button class="btn" onclick="showScreen('duaa')">التالي ➜</button>
+  </div>
+
+  <!-- الدعاء -->
+  <div id="duaa" class="screen">
+    <h2>رجائي 🙁🙁🙁🙁</h2>
+    <div class="card dua">
+      <p>
+        يا الله… يا رب…<br><br>
+        إنه يردك لي، ويكتبك من نصيبي، ويكتبني من نصيبه، ولا يحط للمشاكل والتفرقة بيننا يا رب.<br><br>
+        بظل أدعي لك، ما بنساك أبداً من دعواتي.<br>
+        بظل فخورة فيك، وبظل سعيدة فيك، وبظل أحبك دام راسي يشم الهوا.<br><br>
+        <span class="highlight"> أعتذر منك على كل شي فروس حبيبي 🙁❣️</span><br>
+        ولو نعدل، ولو ترجع لي، بكون لك كل شي تحبه وترضاه وعد
+      </p>
+    </div>
+    <button class="btn" onclick="showScreen('reasons')">next ➜</button>
+  </div>
+
+
+  <!-- ذكرياتنا -->
+  <div id="memories" class="screen">
+    <h2>ذكرياتنا وايامنا الحلوه 😞😞❤️‍🩹</h2>
+    <p class="subtitle">لحظات ما أنساها معاك فروس </p>
+    
+    <div class="gallery" id="gallery"></div>
+
+    <h3>songs</h3>
+    
+    <!-- مشغل الأغاني (الآيبود) -->
+    <div class="ipod-player">
+      <div class="ipod-screen">
+        <div class="ipod-header">
+          <span>🎵playlist </span>
+        </div>
+        
+        <ul class="playlist" id="playlist"></ul>
+        
+        <div class="now-playing">
+          <p id="currentSongTitle">choose a song</p>
+          <div class="progress-bar">
+            <div class="progress" id="progressBar"></div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="ipod-controls">
+        <button class="ipod-btn" onclick="prevSong()">⏮</button>
+        <button class="ipod-btn play-btn" onclick="togglePlay()" id="playBtn">▶</button>
+        <button class="ipod-btn" onclick="nextSong()">⏭</button>
+      </div>
+    </div>
+
+    <button class="btn" onclick="showScreen('question')" style="margin-top: 40px;">next ➜</button>
+  </div>
+
+  <!-- السؤال النهائي -->
+  <div id="question" class="screen">
+    <h2>سؤال أخير</h2>
+    <p class="question-text" style="line-height: 1.8; font-size: 1.4rem; padding: 0 10px;">
+      ممكن نرجع لبعضنا ونبني ذكريات أحلى ونعيش بكل سعادة؟ 
+    </p>
+    
+    <div class="btns" style="margin-top: 50px;">
+      <button class="btn yes" id="yesBtn" onclick="yesAnswer()">yes </button>
+      <button class="btn no" id="noBtn" onclick="shrinkNo()">no</button>
+    </div>
+  </div>
+
+  <!-- شاشة القبول -->
+  <div id="accepted" class="screen">
+    <h1 class="glow">أحببببك فرووووسوسوسسس والله أحبكبكبكبككبحبك انا خديجه انا أحببببك </h1>
+    <p class="subtitle">اوعددددك اني بكووون كل شي تحببببه وتررضااااه إحبك أحببببك 🙁🙁🙁🙁❣️❣️❣️❣️.</p>
+    <div class="hearts-rain" id="heartsRain"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
